@@ -1,5 +1,8 @@
 # Single Fan Drone 2D Simulator
 
+The deterministic RL-environment foundation and its action/observation contract
+are documented in [docs/rl_environment_contract.md](docs/rl_environment_contract.md).
+
 이 저장소는 **single fan / ducted fan 드론**을 분석하기 위한 Python 기반 2D 시뮬레이터입니다.
 
 목표는 바로 강화학습으로 가는 것이 아니라, 먼저 다음을 차근차근 확인하는 것입니다.
